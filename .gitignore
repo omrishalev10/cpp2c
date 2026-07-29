@@ -1,0 +1,28 @@
+﻿# Build artifacts
+run
+WD
+pp_server
+pp_client
+*.o
+*.exe
+*.out
+*.so
+*.a
+*.d
+
+bin/
+lib/
+**/bin/
+**/lib/
+**/log/*.log
+
+# Personal study notes (local only)
+IMPLEMENTATION.md
+**/IMPLEMENTATION.md
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
